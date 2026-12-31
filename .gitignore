@@ -1,0 +1,77 @@
+# ==========================
+# Power BI
+# ==========================
+
+# Power BI temporary files
+**/.pbi/
+*.pbix.tmp
+*.pbit.tmp
+
+# ==========================
+# Microsoft Excel
+# ==========================
+
+# Temporary Excel files
+~$*.xls
+~$*.xlsm
+
+# ==========================
+# PostgreSQL / SQL
+# ==========================
+
+# Database files and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+
+# ==========================
+# Environment Variables
+# ==========================
+
+.env
+.env.*
+!.env.example
+
+# ==========================
+# Python
+# ==========================
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ==========================
+# Operating System
+# ==========================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================
+# IDE and Editor
+# ==========================
+
+.vscode/
+.idea/
+
+# ==========================
+# Logs and Temporary Files
+# ==========================
+
+*.log
+*.tmp
+*.temp
+
+# ==========================
+# Sensitive Credentials
+# ==========================
+
+credentials.json
+secrets.json
+*.pem
+*.key
