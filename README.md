@@ -1,4 +1,4 @@
-![Banner](images/banner.png)
+![Banner](7_images/banner.png)
 
 # Analyzing the U.S. Electric Vehicle Market Share
 
@@ -68,19 +68,19 @@ The Power BI report contains three pages.
 
 Provides a high-level overview of the U.S. vehicle market, including total registered vehicles, electric vehicles, EV adoption, and other key indicators.
 
-![Executive Overview](5_powerbi/screenshots/executive_overview.png)
+![Executive Overview](5_power_bi/screenshots/01_executive_overview.png)
 
 ### 2. State-Level Analysis
 
 Examines differences in EV adoption and vehicle registrations across U.S. states, helping identify leading markets and states with relatively lower EV penetration.
 
-![State-Level Analysis](5_powerbi/screenshots/state_analysis.png)
+![State-Level Analysis](5_power_bi/screenshots/02_state_analysis.png)
 
 ### 3. Alternative Fuel Analysis
 
 Explores the composition of the registered vehicle fleet across different fuel categories, including electric, hybrid, gasoline, diesel, and other alternative fuel vehicles.
 
-![Alternative Fuel Analysis](5_powerbi/screenshots/alternative_fuel_analysis.png)
+![Alternative Fuel Analysis](5_power_bi/screenshots/03_alternative_fuel_analysis.png)
 
 ## Key Findings
 
